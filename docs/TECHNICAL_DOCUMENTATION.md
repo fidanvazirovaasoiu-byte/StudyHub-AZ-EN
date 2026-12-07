@@ -134,4 +134,4 @@ python manage.py runserver
 
 For production-like settings, set a strong `DJANGO_SECRET_KEY`, `DJANGO_DEBUG=0`, exact `DJANGO_ALLOWED_HOSTS`, exact `DJANGO_CSRF_TRUSTED_ORIGINS`, HTTPS, private media storage, malware scanning, backups, and a production WSGI/ASGI deployment.
 
-See [PythonAnywhere deployment](DEPLOYMENT_GUIDE.md) for exact production configuration. The application exposes login and logout routes. Staff author quizzes through Django Admin. Material detail pages show the contributor username.
+See [PythonAnywhere deployment](DEPLOYMENT_GUIDE.md) for exact production configuration. The application exposes login and logout routes. Students submit quizzes through `/quizzes/create/`. The application records the creator and saves the quiz and its questions atomically as inactive. Staff can author and publish quizzes in Django Admin. Migration `0003_quiz_creator` permits a null creator for older quizzes. Material detail pages show the contributor username.

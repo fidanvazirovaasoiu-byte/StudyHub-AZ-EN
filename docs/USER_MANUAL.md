@@ -92,6 +92,6 @@ Authorized staff can sign in at https://fidan.pythonanywhere.com/admin/. A norma
 
 No search results: remove filters or use a broader keyword. Upload rejected: check the file type, size and document integrity. Missing public submission: check its moderation status. Access denied: sign in with the appropriate account or contact the project administrator.
 
-This manual describes the previously deployed release as documented in the final Django project archive and instructor demonstration guide. Student quiz authoring (FR-10) is a separate candidate change and is not presented as a live feature. The live website was not independently retested for this manual.
+From **Quizzes**, select **Create quiz**. Fill in the quiz title and language, write at least one question, enter four options and choose the correct option number. Leave unused question forms blank. A staff member reviews the submission and selects **Is active** in Django Admin when it is ready to appear in the quiz catalogue.
 
 Reference: StudyHub_Final_Django_Project(1).zip (forms, routes, templates and admin configuration); StudyHub_University_Demo_Guide(1).md.

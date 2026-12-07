@@ -163,7 +163,7 @@ class StudentQuizCreationTests(TestCase):
         from .models import Quiz
         user = get_user_model().objects.create_user(username='quiz_author', password='Example-test-only-123')
         self.client.force_login(user)
-        data = {'title':'Student quiz','description':'Practice','language':'en','questions-TOTAL_FORMS':'1','questions-INITIAL_FORMS':'0','questions-MIN_NUM_FORMS':'1','questions-MAX_NUM_FORMS':'10','questions-0-text':'2+2?','questions-0-option_1':'4','questions-0-option_2':'3','questions-0-option_3':'2','questions-0-option_4':'1','questions-0-correct':'1','questions-0-explanation':'Addition'}
+        data = {'title':'Student quiz','description':'Practice','language':'en','questions-TOTAL_FORMS':'4','questions-INITIAL_FORMS':'0','questions-MIN_NUM_FORMS':'1','questions-MAX_NUM_FORMS':'10','questions-0-text':'2+2?','questions-0-option_1':'4','questions-0-option_2':'3','questions-0-option_3':'2','questions-0-option_4':'1','questions-0-correct':'1','questions-0-explanation':'Addition'}
         response = self.client.post(reverse('quiz_create'), data)
         self.assertRedirects(response, reverse('quiz_list'))
         quiz = Quiz.objects.get(title='Student quiz')
