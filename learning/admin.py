@@ -49,7 +49,7 @@ class QuestionInline(admin.StackedInline):
     show_change_link = True
 @admin.register(Quiz)
 class QuizAdmin(admin.ModelAdmin):
-    list_display = ("title", "subject", "language", "is_active", "is_demo")
+    list_display = ("title", "creator", "subject", "language", "is_active", "is_demo")
     list_filter = ("is_active", "language", "is_demo")
     search_fields = ("title", "description")
     inlines = (QuestionInline,)
