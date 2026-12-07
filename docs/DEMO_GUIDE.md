@@ -35,3 +35,14 @@ Open `http://127.0.0.1:8000/`. Run `python manage.py seed_demo` again safely if 
 ## Demo-data provenance
 
 The seed command creates six universities, six subject areas, five material categories, fourteen materials including three original sample practice papers, and four quizzes. No official university paper is bundled.
+
+## Completion checklist — 7 December 2026
+
+| Task | Evidence |
+| --- | --- |
+| T7 Study materials | The reproducible catalogue includes 14 original demo materials, three labelled practice papers and four quizzes across AZ and EN. |
+| FR-10 Learning features | [PR #1](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/pull/1) was merged. Student submission, staff activation and scoring passed an isolated browser walkthrough. |
+| T9 Integration | Chromium covered registration, profiles, language switching, materials, upload and download permissions, moderation, feedback and quizzes. |
+| T10 Testing and fixes | [Testing report](TESTING_REPORT.md) records 13 passing tests, the form fix and production verification. |
+| T11 Documentation | The README and five guides describe the release. The approved v2.0 design report and supplementary v3.0 are stored separately. |
+| T12 Demonstration | The sequence above is ready. The moderation steps require an authorized staff session. |
