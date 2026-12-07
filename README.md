@@ -2,6 +2,22 @@
 
 A Django-based, server-rendered learning community concept for university students in Azerbaijan. It supports Azerbaijani and English interface preferences, reviewed study material, useful votes, ratings, practice quizzes and saved results. Demonstration content is explicitly labelled and is not represented as an official university document or exam paper.
 
+## Problem statement
+
+ASOIU and other Azerbaijani university students need a central place to discover study resources, share notes, and practise for exams across Azerbaijani and English.
+
+## Objectives
+
+- Make study materials discoverable by university, subject, category and language.
+- Support moderated peer contributions and community feedback.
+- Give learners a way to practise and review quiz results in their own account.
+
+## Technology stack
+
+Python 3.12, Django 5.2, SQLite, Django templates, HTML, CSS, JavaScript, Python-Markdown and Bleach. PythonAnywhere serves the application over HTTPS through WSGI.
+
+**Live website** [StudyHub AZ · EN](https://fidan.pythonanywhere.com/)
+
 ## Features actually implemented
 
 - Guest homepage, public approved-material catalogue, search, four filters (university, subject, category, language), material detail, About page and quiz catalogue.
@@ -70,11 +86,11 @@ The primary interface text is bilingual in `learning/translations.py` and suppli
 
 `Dockerfile` and `docker-compose.yml` are provided. Build and run with `docker compose up --build`; the entrypoint runs migrations and seeds illustrative content, and creates the admin user only when `DJANGO_SUPERUSER_USERNAME` and `DJANGO_SUPERUSER_PASSWORD` are supplied. Set unique secrets outside source control. The SQLite database and uploads are persisted in named volumes.
 
-Docker was not installed in the development environment, so the Docker image and Compose workflow were inspected but **not executed**; see TESTING_REPORT.md.
+Docker was not installed in the development environment, so the Docker image and Compose workflow were inspected but **not executed**; see [Testing Report](docs/TESTING_REPORT.md).
 
 ## Deployment preparation and limitations
 
-See [PythonAnywhere deployment](deployment/PYTHONANYWHERE.md) for the free hosting configuration and [Testing report](TESTING_REPORT.md) for verified results and release status. The hosted configuration uses the provider's WSGI and static-file services, persistent SQLite and private disk storage for uploads. Browser downloads go through Django permissions.
+See [PythonAnywhere deployment](docs/DEPLOYMENT_GUIDE.md) for the free hosting configuration and [Testing report](docs/TESTING_REPORT.md) for verified results and release status. The hosted configuration uses the provider's WSGI and static-file services, persistent SQLite and private disk storage for uploads. Browser downloads go through Django permissions.
 
 The project is sized for a classroom demonstration. Quiz authoring is available through Django Admin. Email verification, password recovery, automatic translation and malware scanning are outside the current feature set. File validation checks size and expected format; administrators should approve only files they trust.
 
@@ -88,9 +104,18 @@ static/css, static/js/   responsive interface assets
 media/                   local development uploads (ignored by git)
 requirements.txt
 Dockerfile, docker-compose.yml, .dockerignore
-README.md, TECHNICAL_DOCUMENTATION.md
+docs/                    user, technical, testing, demo and deployment guides
+deployment/              PythonAnywhere bootstrap and WSGI example
 ```
 
 ## License and demo data
 
 No third-party university materials are bundled. The seed data is original illustrative text for a student project demonstration and must not be cited as official curricula, lectures or examination questions.
+
+## Author
+
+Developed as a Software Engineering project at Azerbaijan State Oil and Industry University (ASOIU).
+
+## Documentation
+
+See the [documentation index](docs/README.md) for release and design-report status.
