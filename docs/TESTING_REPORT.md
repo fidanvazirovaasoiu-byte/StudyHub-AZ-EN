@@ -30,3 +30,7 @@ PythonAnywhere runs the project with Python 3.12, Django 5.2.20 and its managed 
 A temporary student registered, uploaded a test attachment and completed a quiz. Anonymous requests received 404 for the pending material and its file. After moderation and a provider reload, the approved material reappeared in public search, its saved attachment matched the original bytes, and the quiz attempt was still in SQLite. The temporary account and test data were removed after the check.
 
 The first renewal date shown by PythonAnywhere is 6 January 2027. The owner can extend it from the Web dashboard. A personal Django staff account still needs to be set up for the owner to access moderation and quiz authoring.
+
+## Git repository verification
+
+A clean virtual environment installed the declared requirements. Fresh SQLite migrations, demo seeding and system checks passed on the stable branch. The schema matched its migrations and all 11 automated tests passed. The separate FR-10 branch records its own verification. Docker was unavailable for execution.
