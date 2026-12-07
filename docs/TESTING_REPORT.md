@@ -46,3 +46,7 @@ The verified release was merged in PR #1 and applied on PythonAnywhere. The host
 ## Docker configuration review — 7 December 2026
 
 The Dockerfile, startup script and Compose file were reviewed. The Compose demo port is bound to loopback, and the build context excludes environment variants, local environments, SQLite sidecar files and archives. The Compose YAML parsed successfully and the startup script passed shell syntax checking. Docker CLI and a Docker daemon socket were unavailable. Image build, container startup, container migrations and container tests were therefore unverified.
+
+## Production administrator verification — 7 December 2026
+
+Verified successful browser sign-in to Django Admin and confirmed the live Materials page exposes approval and rejection actions. On the deployed Django application, a rollback-only integration check verified that a pending test material was hidden from guests, became visible after approval, and became hidden again after rejection. The transaction was rolled back and the temporary record was absent afterward.

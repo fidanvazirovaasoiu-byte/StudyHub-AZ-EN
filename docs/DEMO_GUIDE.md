@@ -2,7 +2,7 @@
 
 ## Before presenting
 
-Open [StudyHub AZ · EN](https://fidan.pythonanywhere.com/). For the live moderation and quiz-authoring steps, arrange staff access before presenting. For an offline classroom fallback, use the local setup below. Prepare a small original PDF and keep a separate browser session available for the staff account.
+Open [StudyHub AZ · EN](https://fidan.pythonanywhere.com/). For the live moderation and quiz-authoring steps, sign in with the verified administrator account in a separate browser session. For an offline classroom fallback, use the local setup below. Prepare a small original PDF and keep a separate browser session available for the staff account.
 
 ## Start the application locally
 
@@ -53,4 +53,4 @@ Planned dates are transcribed from the original October–December 2026 Gantt ch
 | T9 Integration and testing | 15–21 Dec | 7 Dec | Chromium covered registration, profiles, language switching, materials, access controls, moderation, ratings and quizzes. |
 | T10 Fixes and retesting | 22–24 Dec | 7 Dec | Verified quiz-form fix and 13 passing tests. Docker runtime verification remains open because the runtime was unavailable. |
 | T11 Documentation | 20 Nov–10 Dec | 7 Dec | README, guides, testing report and this checklist updated. |
-| T12 Final demonstration | 31 Dec | Guide finalized 7 Dec | Presentation to the professor is pending. Live moderation requires an authorized administrator account. |
+| T12 Final demonstration | 31 Dec | Guide finalized 7 Dec | Ready for demonstration. Administrator sign-in and material moderation were verified on 7 Dec. The presentation to the professor is pending. |
