@@ -42,3 +42,7 @@ Django checks, schema drift checks, fresh migrations, and all 13 automated tests
 Chromium passed the public catalogue, four filters and search, language switching, Markdown, mobile navigation and desktop workflows. It also passed registration, profile editing, login/logout, upload review and permissions, downloads, ratings and voting, quiz submission validation, staff moderation, quiz scoring and private history. This run used an isolated database.
 
 The verified release was merged in PR #1 and applied on PythonAnywhere. The host applied migration 0003 and served the updated catalogue after reload. Before deployment, the SQLite backup passed its integrity check and the uploaded files were copied into a restricted-access backup. The live database passed its integrity check. Comparing 21 tables to the backup showed that the existing records were preserved, with one session row updated during language switching. Uploaded files matched the backup. Deployment file checksums matched the staged release.
+
+## Docker configuration review — 7 December 2026
+
+The Dockerfile, startup script and Compose file were reviewed. The Compose demo port is bound to loopback, and the build context excludes environment variants, local environments, SQLite sidecar files and archives. The Compose YAML parsed successfully and the startup script passed shell syntax checking. Docker CLI and a Docker daemon socket were unavailable. Image build, container startup, container migrations and container tests were therefore unverified.

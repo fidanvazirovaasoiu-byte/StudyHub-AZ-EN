@@ -6,3 +6,11 @@ __pycache__
 media
 staticfiles
 .env
+.env.*
+!.env.example
+venv
+.pytest_cache
+.coverage
+htmlcov
+*.sqlite3-*
+*.zip

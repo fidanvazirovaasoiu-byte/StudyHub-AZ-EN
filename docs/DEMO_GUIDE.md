@@ -38,11 +38,19 @@ The seed command creates six universities, six subject areas, five material cate
 
 ## Completion checklist — 7 December 2026
 
-| Task | Evidence |
-| --- | --- |
-| T7 Study materials | The reproducible catalogue includes 14 original demo materials, three labelled practice papers and four quizzes across AZ and EN. |
-| FR-10 Learning features | [PR #1](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/pull/1) was merged. Student submission, staff activation and scoring passed an isolated browser walkthrough. |
-| T9 Integration | Chromium covered registration, profiles, language switching, materials, upload and download permissions, moderation, feedback and quizzes. |
-| T10 Testing and fixes | [Testing report](TESTING_REPORT.md) records 13 passing tests, the form fix and production verification. |
-| T11 Documentation | The README and five guides describe the release. The approved v2.0 design report and supplementary v3.0 are stored separately. |
-| T12 Demonstration | The sequence above is ready. The moderation steps require an authorized staff session. |
+Planned dates are transcribed from the original October–December 2026 Gantt chart. Evidence dates show when a result was verified or documented. An unknown actual finish is left open.
+
+| Task | Planned dates (2026) | Actual finish or dated evidence | Status and evidence |
+| --- | --- | --- | --- |
+| T1 Project planning | 20–22 Oct | Exact finish unknown | Original Gantt baseline exists. |
+| T2 Requirements collection | 23–29 Oct | Exact finish unknown | The approved v2.0 report records the requirements. |
+| T3 Requirements analysis | 30 Oct–5 Nov | Exact finish unknown | The approved report records functional and non-functional requirements. |
+| T4 System design | 6–16 Nov | Exact finish and approval date unknown | Approved System Design Report v2.0 is preserved. v3.0 supplements it. |
+| T5 UI prototype | 6–19 Nov | Verified by 6 Dec | The original prototype finish date is unknown. The implemented desktop and mobile interface passed browser checks. |
+| T6 Core development | 17–30 Nov | Deployed by 6 Dec | The original Django baseline was deployed and verified. |
+| T7 Study materials | 1–14 Dec | 7 Dec | Deployed catalogue verified with 14 original demo materials, three labelled practice papers and four quizzes across AZ and EN. |
+| T8 Learning features | 20–26 Nov | 7 Dec | [FR-10](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/pull/1) merged and deployed. Student submission, staff activation and scoring passed in an isolated browser. |
+| T9 Integration and testing | 15–21 Dec | 7 Dec | Chromium covered registration, profiles, language switching, materials, access controls, moderation, ratings and quizzes. |
+| T10 Fixes and retesting | 22–24 Dec | 7 Dec | Verified quiz-form fix and 13 passing tests. Docker runtime verification remains open because the runtime was unavailable. |
+| T11 Documentation | 20 Nov–10 Dec | 7 Dec | README, guides, testing report and this checklist updated. |
+| T12 Final demonstration | 31 Dec | Guide finalized 7 Dec | Presentation to the professor is pending. Live moderation requires an authorized administrator account. |
