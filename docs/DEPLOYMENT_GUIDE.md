@@ -21,3 +21,7 @@ Django's deployment checker can flag HTTPS redirection because PythonAnywhere en
 - [Free account features and expiry](https://help.pythonanywhere.com/pages/FreeAccountsFeatures/)
 - [Persistent disk and quotas](https://help.pythonanywhere.com/pages/DiskQuota/)
 - [Enable Force HTTPS](https://help.pythonanywhere.com/pages/ForcingHTTPS/)
+
+## Updating an existing instance
+
+Keep a restricted-access backup of the SQLite database (with the SQLite backup API), media and active WSGI file. Stage the verified Git revision separately and run Django checks and migration planning before switching the app. Apply migrations to the persistent SQLite database and run the idempotent seed command. Retain the old source until the new release passes public checks. If app startup fails after an additive migration, switch back to the prior source and reload. Restore database files only when necessary and after preserving changes made since the snapshot.

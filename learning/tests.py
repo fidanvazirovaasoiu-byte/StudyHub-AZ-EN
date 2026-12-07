@@ -152,3 +152,23 @@ class PlatformTests(TestCase):
         self.assertRedirects(response, reverse("attempt_detail", args=[attempt.pk]))
         self.assertEqual(attempt.score, 0)
         self.assertIsNone(attempt.answers.get().selected_option)
+
+
+from django.test import TestCase
+from django.contrib.auth import get_user_model
+from django.urls import reverse
+
+class StudentQuizCreationTests(TestCase):
+    def test_student_can_submit_inactive_quiz(self):
+        from .models import Quiz
+        user = get_user_model().objects.create_user(username='quiz_author', password='Example-test-only-123')
+        self.client.force_login(user)
+        data = {'title':'Student quiz','description':'Practice','language':'en','questions-TOTAL_FORMS':'4','questions-INITIAL_FORMS':'0','questions-MIN_NUM_FORMS':'1','questions-MAX_NUM_FORMS':'10','questions-0-text':'2+2?','questions-0-option_1':'4','questions-0-option_2':'3','questions-0-option_3':'2','questions-0-option_4':'1','questions-0-correct':'1','questions-0-explanation':'Addition'}
+        response = self.client.post(reverse('quiz_create'), data)
+        self.assertRedirects(response, reverse('quiz_list'))
+        quiz = Quiz.objects.get(title='Student quiz')
+        self.assertEqual(quiz.creator, user)
+        self.assertFalse(quiz.is_active)
+        self.assertEqual(quiz.questions.get().options.filter(is_correct=True).count(), 1)
+    def test_guest_cannot_create_quiz(self):
+        self.assertEqual(self.client.get(reverse('quiz_create')).status_code, 302)

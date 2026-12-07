@@ -84,3 +84,22 @@ class MaterialForm(forms.ModelForm):
             finally:
                 f.seek(0)
         return f
+
+
+from .models import Quiz
+
+class QuizCreationForm(forms.ModelForm):
+    class Meta:
+        model = Quiz
+        fields = ('title', 'description', 'subject', 'language')
+
+class QuizQuestionForm(forms.Form):
+    text = forms.CharField(max_length=1000, widget=forms.Textarea(attrs={'rows': 2}))
+    option_1 = forms.CharField(max_length=400)
+    option_2 = forms.CharField(max_length=400)
+    option_3 = forms.CharField(max_length=400)
+    option_4 = forms.CharField(max_length=400)
+    correct = forms.ChoiceField(choices=[('', 'Select the correct option')] + [(str(i), str(i)) for i in range(1, 5)])
+    explanation = forms.CharField(required=False, max_length=2000, widget=forms.Textarea(attrs={'rows': 2}))
+
+QuizQuestionFormSet = forms.formset_factory(QuizQuestionForm, extra=3, min_num=1, validate_min=True, max_num=10, validate_max=True)

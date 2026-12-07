@@ -151,3 +151,25 @@ def attempt_detail(request, pk):
     return render(request, "learning/attempt_detail.html", {"attempt": attempt})
 
 def about(request): return render(request, "learning/about.html")
+
+
+@login_required
+def quiz_create(request):
+    from .forms import QuizCreationForm, QuizQuestionFormSet
+    from .models import Question, AnswerOption
+    data = request.POST if request.method == 'POST' else None
+    form = QuizCreationForm(data)
+    questions = QuizQuestionFormSet(data, prefix='questions')
+    if request.method == 'POST' and form.is_valid() and questions.is_valid():
+        with transaction.atomic():
+            quiz = form.save(commit=False)
+            quiz.creator = request.user
+            quiz.is_active = False  # staff review before publication
+            quiz.save()
+            for order, row in enumerate((q.cleaned_data for q in questions if q.cleaned_data), 1):
+                question = Question.objects.create(quiz=quiz, text=row['text'], explanation=row['explanation'], order=order)
+                for i in range(1, 5):
+                    AnswerOption.objects.create(question=question, text=row[f'option_{i}'], order=i, is_correct=str(i)==row['correct'])
+        messages.success(request, 'Quiz submitted for staff review.' if request.session.get('ui_language') != 'az' else 'Test yoxlanış üçün göndərildi.')
+        return redirect('quiz_list')
+    return render(request, 'learning/quiz_create.html', {'form': form, 'questions': questions})

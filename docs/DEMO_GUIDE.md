@@ -30,8 +30,8 @@ Open `http://127.0.0.1:8000/`. Run `python manage.py seed_demo` again safely if 
 6. In `/admin/`, review the submission and choose **Approve selected materials**. It then appears in public search.
 7. In a signed-out tab, find the approved item and download the original file. As the student, rate the approved note and mark it useful. Repeated feedback remains unique per account/material.
 8. Open **Quizzes**, submit answers, and show the saved score, explanations, and owner-only attempt page. Return to the dashboard to show the saved history.
-9. Open **Quizzes** in Django Admin to show where staff add quizzes and questions.
+9. As a student, use **Quizzes → Create quiz** to submit a question with four answer options. Show that the submission is absent from the catalogue until staff review. In the staff session, check the author and question, activate the quiz, and return to the student session to take it and show the score.
 
 ## Demo-data provenance
 
-The seed command creates six universities, six subject areas, five material categories, twelve materials including two original sample practice papers, and three quizzes. No official university paper is bundled.
+The seed command creates six universities, six subject areas, five material categories, fourteen materials including three original sample practice papers, and four quizzes. No official university paper is bundled.

@@ -18,6 +18,7 @@ urlpatterns = [
     path("materials/<int:pk>/download/", views.material_download, name="material_download"),
     path("materials/<int:pk>/rate/", views.material_rate, name="material_rate"),
     path("materials/<int:pk>/vote/", views.material_vote, name="material_vote"),
+    path("quizzes/create/", views.quiz_create, name="quiz_create"),
     path("quizzes/", views.quiz_list, name="quiz_list"),
     path("quizzes/<int:pk>/", views.quiz_detail, name="quiz_detail"),
     path("attempts/<int:pk>/", views.attempt_detail, name="attempt_detail"),

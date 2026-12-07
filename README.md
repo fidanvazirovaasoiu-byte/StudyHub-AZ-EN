@@ -27,7 +27,7 @@ Python 3.12, Django 5.2, SQLite, Django templates, HTML, CSS, JavaScript, Python
 - Multiple-choice quiz submission, server-calculated scores, persisted answers, correct answers and explanations; results are private to the attempt owner.
 - Django Admin management and bulk approve/reject actions for study materials; model filters/search and quiz question/option editing.
 - Responsive custom HTML/CSS interface and an AZ/EN session-based switch. Study-material language remains separate from interface language. Material notes support restricted Markdown rendered through Python-Markdown and sanitized with Bleach.
-- Idempotent demonstration-data command: 6 universities, 6 subjects, 5 categories including Past exams & practice papers, bilingual study materials, two original sample papers, and 3 quizzes with 3 questions each.
+- Idempotent demonstration-data command: 6 universities, 6 subjects, 5 categories including Past exams & practice papers, bilingual study materials, three original sample papers, and 4 quizzes with 3 questions each.
 
 ## Requirements and local setup
 
@@ -92,7 +92,7 @@ Docker was not installed in the development environment, so the Docker image and
 
 See [PythonAnywhere deployment](docs/DEPLOYMENT_GUIDE.md) for the free hosting configuration and [Testing report](docs/TESTING_REPORT.md) for verified results and release status. The hosted configuration uses the provider's WSGI and static-file services, persistent SQLite and private disk storage for uploads. Browser downloads go through Django permissions.
 
-The project is sized for a classroom demonstration. Quiz authoring is available through Django Admin. Email verification, password recovery, automatic translation and malware scanning are outside the current feature set. File validation checks size and expected format; administrators should approve only files they trust.
+The project is sized for a classroom demonstration. Students submit quizzes for review. Staff create quizzes and publish reviewed submissions through Django Admin. Email verification, password recovery, automatic translation and malware scanning are outside the current feature set. File validation checks size and expected format; administrators should approve only files they trust.
 
 ## Project layout
 

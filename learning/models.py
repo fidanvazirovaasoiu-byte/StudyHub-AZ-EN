@@ -87,6 +87,7 @@ class MaterialVote(TimeStampedModel):
         constraints = [models.UniqueConstraint(fields=["material", "user"], name="unique_material_vote_per_user")]
 
 class Quiz(TimeStampedModel):
+    creator = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL, related_name="created_quizzes")
     title = models.CharField(max_length=180)
     description = models.TextField(blank=True)
     subject = models.ForeignKey(Subject, null=True, blank=True, on_delete=models.SET_NULL, related_name="quizzes")

@@ -34,3 +34,9 @@ The first renewal date shown by PythonAnywhere is 6 January 2027. The owner can 
 ## Git repository verification
 
 A clean virtual environment installed the declared requirements. Fresh SQLite migrations, demo seeding and system checks passed on the stable branch. The schema matched its migrations and all 11 automated tests passed. The separate FR-10 branch records its own verification. Docker was unavailable for execution.
+
+## 7 December 2026 release verification
+
+Django checks, schema drift checks, fresh migrations, and all 13 automated tests passed. Running the seed command twice retained 6 universities, 6 subjects, 14 demonstration materials and 4 quizzes. The updated catalogue adds an English original data-literacy practice paper, an Azerbaijani worked note and an Azerbaijani quiz.
+
+Chromium passed the public catalogue, four filters and search, language switching, Markdown, mobile navigation and desktop workflows. It also passed registration, profile editing, login/logout, upload review and permissions, downloads, ratings and voting, quiz submission validation, staff moderation, quiz scoring and private history. This run used an isolated database.
