@@ -170,5 +170,29 @@ class StudentQuizCreationTests(TestCase):
         self.assertEqual(quiz.creator, user)
         self.assertFalse(quiz.is_active)
         self.assertEqual(quiz.questions.get().options.filter(is_correct=True).count(), 1)
+        reviewer = get_user_model().objects.create_superuser('reviewer', password=None)
+        self.assertEqual(self.client.get(f'/quizzes/{quiz.pk}/').status_code, 404)
+        self.assertEqual(self.client.get('/admin/learning/quiz/').status_code, 302)
+        self.client.force_login(reviewer)
+        path = f'/admin/learning/quiz/{quiz.pk}/change/'
+        q = quiz.questions.get()
+        response = self.client.post(path, {
+            'title': quiz.title, 'language': 'en', 'creator': user.pk, 'is_active': 'on',
+            'questions-TOTAL_FORMS': 1, 'questions-INITIAL_FORMS': 1,
+            'questions-0-id': q.pk, 'questions-0-quiz': quiz.pk,
+            'questions-0-text': q.text, 'questions-0-order': 1, '_save': 'Save',
+        })
+        self.assertEqual(response.status_code, 302)
+        self.client.force_login(user)
+        self.assertContains(self.client.get(f'/quizzes/{quiz.pk}/'), q.text)
+        result = self.client.post(f'/quizzes/{quiz.pk}/', {
+            f'question_{q.pk}': q.options.get(is_correct=True).pk,
+        })
+        attempt = user.quiz_attempts.get()
+        self.assertRedirects(result, f'/attempts/{attempt.pk}/')
+        self.assertEqual(attempt.percentage, 100)
+        self.client.force_login(reviewer)
+        self.assertEqual(self.client.get(result.url).status_code, 404)
+
     def test_guest_cannot_create_quiz(self):
         self.assertEqual(self.client.get(reverse('quiz_create')).status_code, 302)

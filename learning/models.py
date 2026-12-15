@@ -44,6 +44,7 @@ class Category(TimeStampedModel):
     def __str__(self): return self.name
 
 class Material(TimeStampedModel):
+    import_key = models.CharField(max_length=64, unique=True, null=True, editable=False)
     LANGUAGES = [("az", "Azərbaycan dili"), ("en", "English")]
     STATUSES = [("pending", "Pending review"), ("approved", "Approved"), ("rejected", "Rejected")]
     PAPER_TYPES = [("not_exam", "Study material"), ("sample", "Sample practice paper"), ("official", "Official university paper")]
@@ -87,11 +88,13 @@ class MaterialVote(TimeStampedModel):
         constraints = [models.UniqueConstraint(fields=["material", "user"], name="unique_material_vote_per_user")]
 
 class Quiz(TimeStampedModel):
+    import_key = models.CharField(max_length=64, unique=True, null=True, editable=False)
+    university = models.ForeignKey(University, null=True, blank=True, on_delete=models.SET_NULL)
     creator = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL, related_name="created_quizzes")
     title = models.CharField(max_length=180)
     description = models.TextField(blank=True)
     subject = models.ForeignKey(Subject, null=True, blank=True, on_delete=models.SET_NULL, related_name="quizzes")
-    language = models.CharField(max_length=2, choices=Material.LANGUAGES, default="en")
+    language = models.CharField(max_length=2, choices=Material.LANGUAGES + [("bi", "AZ / EN")], default="en")
     is_active = models.BooleanField(default=True)
     is_demo = models.BooleanField(default=False)
     def __str__(self): return self.title
@@ -135,3 +138,20 @@ class QuizAnswer(models.Model):
     is_correct = models.BooleanField(default=False)
     class Meta:
         constraints = [models.UniqueConstraint(fields=["attempt", "question"], name="unique_question_per_attempt")]
+
+
+class Offering(models.Model):
+    """Optional catalogue links, including subjects without any resources yet."""
+    university = models.ForeignKey(University, on_delete=models.CASCADE)
+    subject = models.ForeignKey(Subject, on_delete=models.CASCADE)
+    university_az = models.CharField(max_length=180)
+    subject_az = models.CharField(max_length=120)
+    source_code = models.CharField(max_length=30)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["university", "subject"], name="unique_offering")
+        ]
+
+    def __str__(self):
+        return f"{self.university} · {self.subject}"

@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import University, Profile, Subject, Category, Material, MaterialRating, MaterialVote, Quiz, Question, AnswerOption, QuizAttempt, QuizAnswer
+from .models import Offering, University, Profile, Subject, Category, Material, MaterialRating, MaterialVote, Quiz, Question, AnswerOption, QuizAttempt, QuizAnswer
 
 @admin.register(University)
 class UniversityAdmin(admin.ModelAdmin):
@@ -49,7 +49,7 @@ class QuestionInline(admin.StackedInline):
     show_change_link = True
 @admin.register(Quiz)
 class QuizAdmin(admin.ModelAdmin):
-    list_display = ("title", "creator", "subject", "language", "is_active", "is_demo")
+    list_display = ("title", "creator", "university", "subject", "language", "is_active", "is_demo")
     list_filter = ("is_active", "language", "is_demo")
     search_fields = ("title", "description")
     inlines = (QuestionInline,)
@@ -70,3 +70,10 @@ class QuizAttemptAdmin(admin.ModelAdmin):
 @admin.register(QuizAnswer)
 class QuizAnswerAdmin(admin.ModelAdmin):
     list_display = ("attempt", "question", "selected_option", "is_correct")
+
+
+@admin.register(Offering)
+class OfferingAdmin(admin.ModelAdmin):
+    list_display = ("university", "subject", "subject_az", "university_az", "source_code")
+    list_filter = ("university", "subject")
+    search_fields = ("subject__name", "subject_az", "university__name", "university_az")
