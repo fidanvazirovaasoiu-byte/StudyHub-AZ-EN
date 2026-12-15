@@ -1,6 +1,10 @@
 # StudyHub AZ · EN — Bilingual Study Material & Exam Prep Platform
 
-A Django-based, server-rendered learning community concept for university students in Azerbaijan. It supports Azerbaijani and English interface preferences, reviewed study material, useful votes, ratings, practice quizzes and saved results. Demonstration content is explicitly labelled and is not represented as an official university document or exam paper.
+**Deployed and verified on 15 December 2026.** [Final report](docs/FINAL_REPORT.md) · [Presentation](docs/SPEECH.md) · [Gantt](docs/GANTT.svg) · [ERD](docs/ERD.svg)
+
+The public catalogue contains 28 materials and eight active quizzes. Six submissions remain private pending source review. The live application runs the merged PR #2 code. Later submission changes concern documentation, classroom data and tests.
+
+A Django-based, server-rendered learning community for university students in Azerbaijan. It supports Azerbaijani and English interface preferences, reviewed study material, useful votes, ratings, practice quizzes and saved results. Demonstration content is explicitly labelled and is not represented as an official university document or exam paper.
 
 ## Problem statement
 
@@ -38,8 +42,7 @@ python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 cp .env.example .env                 # optional: export values in your shell or use your preferred env loader
-python manage.py migrate
-python manage.py seed_demo
+python demo_local.py
 python manage.py createsuperuser
 python manage.py runserver
 ```
@@ -55,7 +58,7 @@ export DJANGO_CSRF_TRUSTED_ORIGINS='https://your-preview-host.example'
 
 ### Demo sign-in
 
-Create a student through **Create account**. A demo contributor named `demo_contributor` owns illustrative seeded materials; it has no usable password on newly seeded databases. Create a superuser to demonstrate moderation at `/admin/`.
+The classroom setup requires a clean folder without db.sqlite3 or settings overrides. It applies migrations and loads demo/catalogue.json with one inactive classroom_demo owner. No credentials are included. For the smaller original dataset, run migrate and seed_demo in a separate empty project instead. Create a student through **Create account**. A demo contributor named `demo_contributor` owns illustrative seeded materials; it has no usable password on newly seeded databases. Create a superuser to demonstrate moderation at `/admin/`.
 
 ## Tests and checks
 
@@ -65,10 +68,11 @@ python manage.py makemigrations --check --dry-run
 python manage.py test
 ```
 
-Tests cover public pages/search, registration/login/logout/dashboard and profile updates, PDF/Office upload validation and size limits, pending review and download access, admin moderation, rating/vote uniqueness, quiz scoring persistence, private results, bilingual switching, sanitized Markdown rendering, and sample-paper provenance. Tests run against Django's isolated test database.
+Four attachment-dependent integration tests require STUDYHUB_SOURCE pointing to the original private SQLite file. They skip in the public ZIP. Tests cover public pages/search, registration/login/logout/dashboard and profile updates, PDF/Office upload validation and size limits, pending review and download access, admin moderation, rating/vote uniqueness, quiz scoring persistence, private results, bilingual switching, sanitized Markdown rendering, and sample-paper provenance. Tests run against Django's isolated test database.
 
 ## Data model
 
+- `Offering` records each distinct university and subject pair. Quizzes can also identify a university.
 - `University` has many `Profile` and `Material` rows.
 - Django `User` has a one-to-one `Profile` and owns submitted `Material`, `MaterialRating`, `MaterialVote` and `QuizAttempt` rows.
 - `Subject` and `Category` each classify many materials; a subject may also classify quizzes.

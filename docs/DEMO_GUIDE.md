@@ -1,8 +1,10 @@
 # Instructor demonstration guide
 
+[Speech](SPEECH.md) · [Original schedule redrawn](GANTT.svg) · [Review evidence](FINAL_REPORT.md)
+
 ## Before presenting
 
-Open [StudyHub AZ · EN](https://fidan.pythonanywhere.com/). For the live moderation and quiz-authoring steps, sign in with the verified administrator account in a separate browser session. For an offline classroom fallback, use the local setup below. Prepare a small original PDF and keep a separate browser session available for the staff account.
+Open [StudyHub AZ · EN](https://fidan.pythonanywhere.com/). For the moderation and authoring steps, use a local classroom administrator in a separate browser session. For an offline classroom fallback, use the local setup below. Prepare a small original PDF and keep a separate browser session available for the staff account.
 
 ## Start the application locally
 
@@ -12,13 +14,12 @@ From the project folder:
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python manage.py migrate
-python manage.py seed_demo
+python demo_local.py
 python manage.py createsuperuser
 python manage.py runserver
 ```
 
-Open `http://127.0.0.1:8000/`. Run `python manage.py seed_demo` again safely if the sample database needs to be restored.
+Open `http://127.0.0.1:8000/`. Use a clean folder. The classroom loader refuses to replace an existing database.
 
 ## Suggested walkthrough
 
@@ -34,11 +35,11 @@ Open `http://127.0.0.1:8000/`. Run `python manage.py seed_demo` again safely if 
 
 ## Demo-data provenance
 
-The seed command creates six universities, six subject areas, five material categories, fourteen materials including three original sample practice papers, and four quizzes. No official university paper is bundled.
+The classroom loader creates seven universities, 36 links, 28 approved materials and eight quizzes. The separate original seed_demo command creates six universities, six subject areas, five material categories, fourteen materials including three original sample practice papers, and four quizzes. No official university paper is bundled.
 
 ## Database demonstration
 
-Use an isolated rehearsal site for new writes. In Profile, select ASOIU. Filter by ASOIU, Computer Science, Concept summary and English. After local staff approval, open Algorithms: design techniques and read its source note. In Admin → Offerings, point to the same university and subject. Compare AMU and AzUAC by full name. Show the four options in a question and reload the saved attempt from the dashboard. Use a second student session to demonstrate that the attempt URL returns 404 and Admin is restricted. Keep real accounts and individual results off the projector.
+Use an isolated rehearsal site for new writes. In Profile, select ASOIU. Filter by ASOIU, Computer Science, Concept summary and English. Open Algorithms: design techniques and read its source note. In Admin → Offerings, point to the same university and subject. Compare AMU and AzUAC by full name. Show the four options in a question and reload the saved attempt from the dashboard. Use a second student session to demonstrate that the attempt URL returns 404 and Admin is restricted. Keep real accounts and individual results off the projector.
 
 **Short explanation for the instructor**
 
@@ -56,9 +57,9 @@ Dates follow the supplied chart’s Start and Finish columns. Evidence dates do 
 | T4 System design | 06 Nov | 16 Nov | Unknown | v2 referenced on 7 Dec, ORM and ERD reviewed 15 Dec | Confirm original approval date |
 | T5 UI prototype | 06 Nov | 19 Nov | Unknown | Earlier browser checks by 6 Dec, four widths 15 Dec | Confirm prototype date |
 | T6 Core development | 17 Nov | 30 Nov | Exact date unknown | Deployed by 6 Dec, baseline tests 15 Dec | Preserve baseline during release |
-| T7 Study materials | 01 Dec | 14 Dec | 7 Dec baseline | 14 baseline items, 20 additional items staged locally 15 Dec | Review sources before publishing |
-| T8 Learning features | 20 Nov | 26 Nov | 7 Dec baseline | PR #1, activation and scoring retested 15 Dec | Recheck after release |
-| T9 Integration and testing | 15 Dec | 21 Dec | In progress | 18 local tests passed 15 Dec | Hosted copy passed 15 Dec. Verify deployed site |
-| T10 Fixes and retesting | 22 Dec | 24 Dec | Scheduled | Earlier quiz fix 7 Dec, mobile fixes 15 Dec | Run final regression and revisit Docker if required |
-| T11 Documentation | 20 Nov | 10 Dec | 7 Dec baseline | Guide in 874e7bf, database supplement 15 Dec | Append release evidence |
-| T12 Final demonstration | 31 Dec | 31 Dec | Pending | Walkthrough prepared, local rehearsal 15 Dec | Present to instructor |
+| T7 Study materials | 01 Dec | 14 Dec | 7 Dec baseline | 15 Dec · 14 new approvals, 28 public | Six held for precise references |
+| T8 Learning features | 20 Nov | 26 Nov | 7 Dec baseline | 15 Dec · 8 active quizzes, scoring and privacy passed | None for submitted scope |
+| T9 Integration and testing | 15 Dec | 21 Dec | 15 Dec | Production restore, migration, import and integrity checks | Complete for this release |
+| T10 Fixes and retesting | 22 Dec | 24 Dec | Release fixes 15 Dec | Mobile layout and file test cleanup verified | Scheduled regression window still ahead |
+| T11 Documentation | 20 Nov | 10 Dec | 7 Dec baseline | 15 Dec · final report, ERD, DDL and speech | Record presentation outcome later |
+| T12 Final demonstration | 31 Dec | 31 Dec | Pending | Walkthrough prepared 15 Dec | Present to the professor |

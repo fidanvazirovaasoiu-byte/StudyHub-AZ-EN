@@ -1,5 +1,9 @@
 # StudyHub AZ · EN verification report
 
+**Current status** · [15 December production results](FINAL_REPORT.md). The following dated observations describe earlier releases and retain their original counts.
+
+## Historical record
+
 Verified on 6 December 2026 with Python 3.12.16, Django 5.2.20, Markdown 3.11.4, Bleach 6.4.0 and headless Chromium.
 
 | Check | Observed result |

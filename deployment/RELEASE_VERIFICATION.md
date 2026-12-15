@@ -1,5 +1,9 @@
 # Release verification
 
+**Current status** · [15 December production results](../docs/FINAL_REPORT.md). The following dated observations describe earlier releases and retain their original counts.
+
+## Historical record
+
 Verified against the live PythonAnywhere deployment on 6 December 2026.
 A fingerprint over 46 source and configuration files matched the hosting
 filesystem. The CSS and JavaScript returned by the public site matched the

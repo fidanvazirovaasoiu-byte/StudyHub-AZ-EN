@@ -1,6 +1,8 @@
 # PythonAnywhere deployment
 
-Deployment status is tracked in the testing report. The free account supports one web app on a provider hostname, with a monthly renewal and 512 MiB total disk quota shared by source, environment, SQLite and uploads. SQLite fits a small supervised demonstration. Use the account dashboard to track expiry and disk usage.
+**Existing deployment** · [Live application](https://fidan.pythonanywhere.com/) · [Release evidence](FINAL_REPORT.md). PR #2 and migration 0004 are live. Use [the backup and release procedure](DATABASE.md) for updates. Provisioning below is only for a new installation.
+
+The release report records the latest deployment. The free account supports one web app on a provider hostname, with a monthly renewal and 512 MiB total disk quota shared by source, environment, SQLite and uploads. SQLite fits a small supervised demonstration. Use the account dashboard to track expiry and disk usage.
 
 ## Provisioning
 

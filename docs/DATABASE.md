@@ -1,5 +1,7 @@
 # StudyHub AZ/EN · Database review
 
+[Final production results](FINAL_REPORT.md) · [Printable ERD](ERD.svg) · [Schema only](schema.sql). Pending and inactive states below describe import defaults before the 15 December review.
+
 ASOIU · 15 December 2026 · [Results and screenshots](VALIDATION.md) · [Demo and schedule](DEMO_GUIDE.md)
 
 A request to /materials/ reaches material_list through config/urls.py. The view builds a Django QuerySet for approved materials and filters by related slugs and language. Django turns it into SQL using the SQLite backend selected in settings. The template receives model objects. Admin saves to the same tables. A file field stores the relative path while the file itself lives in MEDIA_ROOT. The supplied SQLite file is only an import source.
@@ -100,7 +102,9 @@ For a populated rehearsal, use a separate writable copy of the verified backup a
 
 Without --apply the importer rolls back. Stable unique keys combine dec26, entity type and source ID. Reruns leave moderated or edited records alone. Older unkeyed materials match by title, language and university/subject pair. Quizzes match either title or combined title within the subject and same or unspecified university. Title collisions are reported and skipped, including all children. Review near matches manually because SQLite case folding is limited for non-ASCII text. Ambiguous catalogue names abort. Stop on unexpected counts.
 
-## Production release and recovery
+## Repeatable release and recovery procedure
+
+The completed release used a private folder outside the data directory. For any future run, choose a new absolute destination.
 
 1. Confirm free disk space, record the current code revision and WSGI/static paths, pause writes and keep the current app and private configuration recoverable. Use a private directory outside the web root. Run the reviewed helper without switching the live code.
 2. Run `python deployment/backup_snapshot.py ~/.studyhub ~/studyhub-backup-20261215` with a fresh destination. Require verified.json, clean SQLite checks and matching media hashes. Rehearse a restore to a separate folder and compare table counts, file hashes, permissions and sample downloads. Keep credentials and backups private.

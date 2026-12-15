@@ -2,7 +2,7 @@
 
 ## Implemented architecture
 
-StudyHub is a server-rendered Django 5.2 monolith. `config` owns settings and root URL routing. The `learning` app owns the academic domain, forms, views, admin moderation, translations, seed command, Markdown filter, and tests. Django templates render HTML; CSS and small vanilla JavaScript provide the responsive interface. SQLite stores development data, while Django authentication provides password hashing, sessions, CSRF protection, and staff permissions.
+StudyHub is a server-rendered Django 5.2 monolith. `config` owns settings and root URL routing. The `learning` app owns the academic domain, forms, views, admin moderation, translations, seed command, Markdown filter, and tests. Django templates render HTML; CSS and small vanilla JavaScript provide the responsive interface. SQLite stores development and production data, while Django authentication provides password hashing, sessions, CSRF protection, and staff permissions.
 
 ```mermaid
 flowchart LR
@@ -18,48 +18,13 @@ flowchart LR
   Uploads[Authorized download endpoint] --> Media[(private media path)]
 ```
 
-The temporary preview is not production hosting. Production deployments must supply an exact `DJANGO_ALLOWED_HOSTS` list and matching `DJANGO_CSRF_TRUSTED_ORIGINS`; the browser smoke test required those environment variables for the forwarding hostname.
+The hosted app uses config.pythonanywhere, HTTPS, a private persistent SQLite file and a separate private media directory. See [production evidence](FINAL_REPORT.md).
 
 ## Data model and ER diagram
 
-```mermaid
-erDiagram
-  USER ||--|| PROFILE : has
-  UNIVERSITY ||--o{ PROFILE : hosts
-  USER ||--o{ MATERIAL : authors
-  UNIVERSITY ||--o{ MATERIAL : classifies
-  SUBJECT ||--o{ MATERIAL : classifies
-  CATEGORY ||--o{ MATERIAL : classifies
-  MATERIAL ||--o{ MATERIAL_RATING : receives
-  USER ||--o{ MATERIAL_RATING : gives
-  MATERIAL ||--o{ MATERIAL_VOTE : receives
-  USER ||--o{ MATERIAL_VOTE : gives
-  SUBJECT ||--o{ QUIZ : groups
-  QUIZ ||--o{ QUESTION : contains
-  QUESTION ||--o{ ANSWER_OPTION : offers
-  USER ||--o{ QUIZ_ATTEMPT : makes
-  QUIZ ||--o{ QUIZ_ATTEMPT : records
-  QUIZ_ATTEMPT ||--o{ QUIZ_ANSWER : contains
-  QUESTION ||--o{ QUIZ_ANSWER : answers
-  ANSWER_OPTION ||--o{ QUIZ_ANSWER : selected
+![Database relationships](ERD.svg)
 
-  MATERIAL {
-    int id PK
-    string title
-    text description
-    text content_markdown
-    string language
-    string paper_type
-    string source_note
-    string status
-    bool is_demo
-  }
-  MATERIAL_RATING { int material_id FK; int user_id FK; int score }
-  MATERIAL_VOTE { int material_id FK; int user_id FK; bool useful }
-  QUIZ_ATTEMPT { int quiz_id FK; int user_id FK; int score; int total_questions }
-```
-
-`Material.paper_type` is `not_exam`, `sample`, or `official`. The seed data only creates original sample papers; no official university paper is bundled. The dedicated category is **Past exams & practice papers**, and every sample page carries an explicit non-official disclosure. An administrator can record an official paper only after checking its `source_note` and provenance.
+[Data dictionary and cardinalities](DATABASE.md) · [SQLite schema](schema.sql). Migration 0004 adds Offering, optional quiz university, bilingual quiz language and unique nullable import keys.
 
 ## UML component and workflow view
 
@@ -80,6 +45,9 @@ classDiagram
   Material --> University
   Material --> MaterialRating
   Material --> MaterialVote
+  Offering --> Subject
+  Offering --> University
+  Quiz --> University
   Quiz --> Question
   Question --> AnswerOption
   Quiz --> QuizAttempt

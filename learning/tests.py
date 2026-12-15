@@ -68,7 +68,12 @@ class PlatformTests(TestCase):
         self.assertEqual(response.status_code, 302)
         pending_upload = Material.objects.get(title="Student upload")
         self.assertEqual(pending_upload.status, "pending")
-        self.assertEqual(self.client.get(reverse("material_download", args=[pending_upload.pk])).status_code, 200)
+        download = self.client.get(reverse("material_download", args=[pending_upload.pk]))
+        try:
+            self.assertEqual(download.status_code, 200)
+            self.assertEqual(b"".join(download.streaming_content), b"%PDF-demo")
+        finally:
+            download.close()
         self.assertEqual(self.client.get(reverse("material_detail", args=[self.pending.pk])).status_code, 200)
         self.client.logout()
         self.assertEqual(self.client.get(reverse("material_detail", args=[self.pending.pk])).status_code, 404)

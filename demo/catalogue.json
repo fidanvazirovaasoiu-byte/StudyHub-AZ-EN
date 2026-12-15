@@ -1,0 +1,2578 @@
+[
+ {
+  "model": "learning.university",
+  "pk": 1,
+  "fields": {
+   "name": "Azerbaijan State Oil and Industry University",
+   "short_name": "ASOIU",
+   "city": "Baku",
+   "slug": "asoiu"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 2,
+  "fields": {
+   "name": "ADA University",
+   "short_name": "ADA",
+   "city": "Baku",
+   "slug": "ada"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 3,
+  "fields": {
+   "name": "Baku State University",
+   "short_name": "BSU",
+   "city": "Baku",
+   "slug": "bsu"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 4,
+  "fields": {
+   "name": "Azerbaijan State University of Economics",
+   "short_name": "UNEC",
+   "city": "Baku",
+   "slug": "unec"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 5,
+  "fields": {
+   "name": "Azerbaijan Technical University",
+   "short_name": "AzTU",
+   "city": "Baku",
+   "slug": "aztu"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 6,
+  "fields": {
+   "name": "Azerbaijan Medical University",
+   "short_name": "AMU",
+   "city": "Baku",
+   "slug": "amu"
+  }
+ },
+ {
+  "model": "learning.university",
+  "pk": 7,
+  "fields": {
+   "name": "Azerbaijan University of Architecture and Construction",
+   "short_name": "AzUAC",
+   "city": "Baku",
+   "slug": "azuac"
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 1,
+  "fields": {
+   "name": "Computer Science",
+   "slug": "computer-science",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 2,
+  "fields": {
+   "name": "Mathematics",
+   "slug": "mathematics",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 3,
+  "fields": {
+   "name": "Economics",
+   "slug": "economics",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 4,
+  "fields": {
+   "name": "English for Academic Purposes",
+   "slug": "english-for-academic-purposes",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 5,
+  "fields": {
+   "name": "Physics",
+   "slug": "physics",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.subject",
+  "pk": 6,
+  "fields": {
+   "name": "Data Analytics",
+   "slug": "data-analytics",
+   "description": "Illustrative learning resources and practice."
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 1,
+  "fields": {
+   "university": 1,
+   "subject": 1,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 2,
+  "fields": {
+   "university": 1,
+   "subject": 2,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 3,
+  "fields": {
+   "university": 1,
+   "subject": 3,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 4,
+  "fields": {
+   "university": 1,
+   "subject": 4,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 5,
+  "fields": {
+   "university": 1,
+   "subject": 5,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 6,
+  "fields": {
+   "university": 1,
+   "subject": 6,
+   "university_az": "Azərbaycan Dövlət Neft və Sənaye Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "ASOIU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 7,
+  "fields": {
+   "university": 2,
+   "subject": 1,
+   "university_az": "ADA Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 8,
+  "fields": {
+   "university": 2,
+   "subject": 2,
+   "university_az": "ADA Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 9,
+  "fields": {
+   "university": 2,
+   "subject": 3,
+   "university_az": "ADA Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 10,
+  "fields": {
+   "university": 2,
+   "subject": 4,
+   "university_az": "ADA Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 11,
+  "fields": {
+   "university": 2,
+   "subject": 5,
+   "university_az": "ADA Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 12,
+  "fields": {
+   "university": 2,
+   "subject": 6,
+   "university_az": "ADA Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "ADA"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 13,
+  "fields": {
+   "university": 3,
+   "subject": 1,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 14,
+  "fields": {
+   "university": 3,
+   "subject": 2,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 15,
+  "fields": {
+   "university": 3,
+   "subject": 3,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 16,
+  "fields": {
+   "university": 3,
+   "subject": 4,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 17,
+  "fields": {
+   "university": 3,
+   "subject": 5,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 18,
+  "fields": {
+   "university": 3,
+   "subject": 6,
+   "university_az": "Bakı Dövlət Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "BSU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 19,
+  "fields": {
+   "university": 4,
+   "subject": 1,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 20,
+  "fields": {
+   "university": 4,
+   "subject": 2,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 21,
+  "fields": {
+   "university": 4,
+   "subject": 3,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 22,
+  "fields": {
+   "university": 4,
+   "subject": 4,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 23,
+  "fields": {
+   "university": 4,
+   "subject": 5,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 24,
+  "fields": {
+   "university": 4,
+   "subject": 6,
+   "university_az": "Azərbaycan Dövlət İqtisad Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "UNEC"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 25,
+  "fields": {
+   "university": 5,
+   "subject": 1,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 26,
+  "fields": {
+   "university": 5,
+   "subject": 2,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 27,
+  "fields": {
+   "university": 5,
+   "subject": 3,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 28,
+  "fields": {
+   "university": 5,
+   "subject": 4,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 29,
+  "fields": {
+   "university": 5,
+   "subject": 5,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 30,
+  "fields": {
+   "university": 5,
+   "subject": 6,
+   "university_az": "Azərbaycan Texniki Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "AzTU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 31,
+  "fields": {
+   "university": 7,
+   "subject": 1,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "Kompüter elmləri",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 32,
+  "fields": {
+   "university": 7,
+   "subject": 2,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "Riyaziyyat",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 33,
+  "fields": {
+   "university": 7,
+   "subject": 3,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "İqtisadiyyat",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 34,
+  "fields": {
+   "university": 7,
+   "subject": 4,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "Akademik məqsədlər üçün ingilis dili",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 35,
+  "fields": {
+   "university": 7,
+   "subject": 5,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "Fizika",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.offering",
+  "pk": 36,
+  "fields": {
+   "university": 7,
+   "subject": 6,
+   "university_az": "Azərbaycan Memarlıq və İnşaat Universiteti",
+   "subject_az": "Verilənlərin təhlili",
+   "source_code": "AMU"
+  }
+ },
+ {
+  "model": "learning.category",
+  "pk": 1,
+  "fields": {
+   "name": "Lecture notes",
+   "slug": "lecture-notes"
+  }
+ },
+ {
+  "model": "learning.category",
+  "pk": 2,
+  "fields": {
+   "name": "Study guide",
+   "slug": "study-guide"
+  }
+ },
+ {
+  "model": "learning.category",
+  "pk": 3,
+  "fields": {
+   "name": "Concept summary",
+   "slug": "concept-summary"
+  }
+ },
+ {
+  "model": "learning.category",
+  "pk": 4,
+  "fields": {
+   "name": "Practice questions",
+   "slug": "practice-questions"
+  }
+ },
+ {
+  "model": "learning.category",
+  "pk": 5,
+  "fields": {
+   "name": "Past exams & practice papers",
+   "slug": "past-exams-practice-papers"
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 1,
+  "fields": {
+   "import_key": null,
+   "title": "Algorithms: Big-O at a glance",
+   "description": "A short illustrative guide to reading common complexity classes.",
+   "content": "Big-O notation describes how running time scales as input grows. O(1): constant; O(log n): logarithmic; O(n): linear; O(n log n): common efficient sorting; O(n²): nested comparisons. This is original demonstration text, not an official course handout.",
+   "university": 1,
+   "subject": 1,
+   "category": 1,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 2,
+  "fields": {
+   "import_key": null,
+   "title": "Alqoritmlər: Big-O qısa bələdçisi",
+   "description": "Mürəkkəblik siniflərini oxumaq üçün qısa nümunə.",
+   "content": "Big-O qeydi giriş ölçüsü artdıqca icra vaxtının necə dəyişdiyini göstərir. O(1): sabit; O(log n): loqarifmik; O(n): xətti; O(n log n): səmərəli çeşidləmə; O(n²): iç-içə müqayisələr. Bu mətn nümayiş məqsədi daşıyır və rəsmi dərs vəsaiti deyil.",
+   "university": 1,
+   "subject": 1,
+   "category": 2,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 3,
+  "fields": {
+   "import_key": null,
+   "title": "Linear algebra: vectors and spaces",
+   "description": "Core definitions with small worked examples.",
+   "content": "A vector is an element of a vector space. Linear combinations form the span of a set; independence means no vector in the set can be formed from the others. Demonstration content only.",
+   "university": 2,
+   "subject": 2,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 4,
+  "fields": {
+   "import_key": null,
+   "title": "Xətti cəbr: vektorlar və fəza",
+   "description": "Əsas anlayışların qısa xülasəsi.",
+   "content": "Vektor xətti fəzanın elementidir. Xətti kombinasiyalar çoxluğun gərdiyini yaradır; xətti asılı olmayan çoxluqda heç bir vektor digərlərinin kombinasiyası deyil. Nümayiş məzmunudur.",
+   "university": 2,
+   "subject": 2,
+   "category": 1,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 5,
+  "fields": {
+   "import_key": null,
+   "title": "Microeconomics: opportunity cost",
+   "description": "A plain-language economics concept summary.",
+   "content": "Opportunity cost is the value of the next-best alternative forgone when a choice is made. It helps compare options even when some benefits are not monetary. Illustrative text.",
+   "university": 4,
+   "subject": 3,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 6,
+  "fields": {
+   "import_key": null,
+   "title": "Mikroiqtisadiyyat: alternativ xərc",
+   "description": "İqtisadi anlayışın sadə dildə izahı.",
+   "content": "Alternativ xərc seçim edərkən imtina edilmiş ən yaxşı növbəti imkanın dəyəridir. Müxtəlif variantları müqayisə etməyə kömək edir. Nümayiş mətni.",
+   "university": 4,
+   "subject": 3,
+   "category": 2,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 7,
+  "fields": {
+   "import_key": null,
+   "title": "Academic writing: claim and evidence",
+   "description": "A tiny checklist for building a clear paragraph.",
+   "content": "State one focused claim, give relevant evidence, explain how that evidence supports the claim, then connect the point to the wider argument. This is an original sample guide.",
+   "university": 3,
+   "subject": 4,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 8,
+  "fields": {
+   "import_key": null,
+   "title": "Fizika: ölçü vahidləri və SI",
+   "description": "SI vahidlərinin qısa yaddaş kartı.",
+   "content": "Uzunluq metr (m), kütlə kiloqram (kg), zaman saniyə (s), elektrik cərəyanı amper (A) ilə ölçülür. Hesablamada vahidləri də izləyin. Nümayiş materialı.",
+   "university": 5,
+   "subject": 5,
+   "category": 1,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 9,
+  "fields": {
+   "import_key": null,
+   "title": "Data analysis: mean and median",
+   "description": "Choosing a useful measure of centre.",
+   "content": "The mean uses every value but can be shifted by outliers. The median is the middle value after sorting and is often more robust for skewed data. Illustrative learning note.",
+   "university": 6,
+   "subject": 6,
+   "category": 2,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 10,
+  "fields": {
+   "import_key": null,
+   "title": "Verilənlərin təhlili: orta və median",
+   "description": "Mərkəzi göstərici seçimi barədə qısa qeydlər.",
+   "content": "Ədədi orta bütün qiymətlərdən istifadə edir, lakin kənar qiymətlərdən təsirlənə bilər. Median sıralanmış sıranın ortasındakı qiymətdir və əyri paylanmalarda daha dayanıqlı ola bilər. Nümayiş qeydi.",
+   "university": 6,
+   "subject": 6,
+   "category": 1,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 11,
+  "fields": {
+   "import_key": null,
+   "title": "Algorithms practice paper — sample",
+   "description": "An original, openly shareable practice paper for algorithm revision.",
+   "content": "# Algorithms practice paper\n\n**Status:** Sample practice paper — not an official university examination.\n\n1. Explain why binary search requires a sorted sequence.\n2. Give the time complexity of merge sort and one reason it is useful.\n3. Write a loop invariant for finding the maximum value in an array.\n\nThese questions are original demonstration content prepared for StudyHub.",
+   "university": 1,
+   "subject": 1,
+   "category": 5,
+   "language": "en",
+   "paper_type": "sample",
+   "source_note": "Original demonstration content prepared for StudyHub.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 12,
+  "fields": {
+   "import_key": null,
+   "title": "Riyaziyyat məşq imtahanı — nümunə",
+   "description": "Xətti cəbr və analiz üzrə orijinal məşq sualları.",
+   "content": "# Riyaziyyat məşq imtahanı\n\n**Status:** Nümunə məşq imtahanıdır — universitetin rəsmi imtahanı deyil.\n\n1. `f(x)=x²-4x+3` funksiyasının minimum nöqtəsini tapın.\n2. `(1,2)` və `(3,6)` nöqtələrindən keçən xəttin meylini hesablayın.\n3. İki ədədin ədədi ortası ilə median arasındakı fərqi izah edin.\n\nSuallar StudyHub nümayişi üçün orijinal hazırlanıb.",
+   "university": 2,
+   "subject": 2,
+   "category": 5,
+   "language": "az",
+   "paper_type": "sample",
+   "source_note": "Original demonstration content prepared for StudyHub.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 13,
+  "fields": {
+   "import_key": null,
+   "title": "Data literacy practice paper — sample",
+   "description": "Original questions on percentages, outliers and interpretation.",
+   "content": "# Data literacy practice paper\n\n1. A survey records 18 positive responses out of 30. Calculate the percentage.\n2. Compare the mean and median of 2, 3, 3, 4 and 18. Which better describes a typical value?\n3. Explain why a survey of one class may not represent an entire university.\n\n**Answer checkpoints:** 60%; mean 6, median 3, median is less affected by the outlier; the class may differ systematically from other classes.",
+   "university": 1,
+   "subject": 6,
+   "category": 5,
+   "language": "en",
+   "paper_type": "sample",
+   "source_note": "Original demonstration content prepared for StudyHub.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 14,
+  "fields": {
+   "import_key": null,
+   "title": "Məlumat savadlılığı — işlənmiş nümunə",
+   "description": "Faiz bəndi və nisbi artımın fərqini hesablama ilə öyrənin.",
+   "content": "# Faiz bəndi və nisbi artım\n\nGöstərici 40%-dən 50%-ə qalxırsa, fərq **10 faiz bəndi** olur. Nisbi artım isə (50 − 40) / 40 = **25%** təşkil edir.\n\n**Məşq:** Göstərici 20%-dən 30%-ə qalxır. Fərq neçə faiz bəndidir? Nisbi artım neçə faizdir?\n\n**Cavab:** 10 faiz bəndi və 50% nisbi artım.",
+   "university": 1,
+   "subject": 6,
+   "category": 2,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Original illustrative text.",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 15,
+  "fields": {
+   "import_key": "dec26:material:1",
+   "title": "Algorithms: design techniques",
+   "description": "Overview of divide and conquer, backtracking, dynamic programming, greedy algorithms and hill-climbing, with prerequisites such as binary search and sorting.",
+   "content": "Overview of divide and conquer, backtracking, dynamic programming, greedy algorithms and hill-climbing, with prerequisites such as binary search and sorting.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Algorithms/Introduction) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 1,
+   "subject": 1,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Algorithms/Introduction · CC BY-SA 4.0 (Wikibooks) · Source flag: 1",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 16,
+  "fields": {
+   "import_key": "dec26:material:2",
+   "title": "Alqoritmlər: layihələndirmə üsulları",
+   "description": "Böl və hökm sür, geriyə qayıtma, dinamik proqramlaşdırma, acgöz alqoritmlər və təpəyə dırmanma üsullarına icmal; ikili axtarış və çeşidləmə kimi ilkin biliklər.",
+   "content": "Böl və hökm sür, geriyə qayıtma, dinamik proqramlaşdırma, acgöz alqoritmlər və təpəyə dırmanma üsullarına icmal; ikili axtarış və çeşidləmə kimi ilkin biliklər.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Algorithms/Introduction) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 1,
+   "subject": 1,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Algorithms/Introduction · CC BY-SA 4.0 (Wikibooks) · Source flag: 1",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 17,
+  "fields": {
+   "import_key": "dec26:material:3",
+   "title": "Mathematical algorithm implementations",
+   "description": "Primality testing, prime generation, Fibonacci numbers, extended Euclidean algorithm, modular exponentiation and polynomial evaluation.",
+   "content": "Primality testing, prime generation, Fibonacci numbers, extended Euclidean algorithm, modular exponentiation and polynomial evaluation.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Algorithm_Implementation/Mathematics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 1,
+   "subject": 1,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Algorithm_Implementation/Mathematics · CC BY-SA 4.0 (Wikibooks) · Source flag: 1",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 18,
+  "fields": {
+   "import_key": "dec26:material:4",
+   "title": "Riyazi alqoritmlərin reallaşdırılması",
+   "description": "Sadəlik testi, sadə ədədlərin generasiyası, Fibonaççi ədədləri, genişlənmiş Evklid alqoritmi, modul üstlü qüvvət və çoxhədlinin hesablanması.",
+   "content": "Sadəlik testi, sadə ədədlərin generasiyası, Fibonaççi ədədləri, genişlənmiş Evklid alqoritmi, modul üstlü qüvvət və çoxhədlinin hesablanması.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Algorithm_Implementation/Mathematics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 1,
+   "subject": 1,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Algorithm_Implementation/Mathematics · CC BY-SA 4.0 (Wikibooks) · Source flag: 1",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 19,
+  "fields": {
+   "import_key": "dec26:material:5",
+   "title": "Python programming basics",
+   "description": "Introductory notes on Python syntax, data types, control flow and functions.",
+   "content": "Introductory notes on Python syntax, data types, control flow and functions.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Python_Programming) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 5,
+   "subject": 1,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Python_Programming · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 20,
+  "fields": {
+   "import_key": "dec26:material:6",
+   "title": "Python proqramlaşdırmanın əsasları",
+   "description": "Python sintaksisi, verilənlər tipləri, idarəetmə strukturları və funksiyalar üzrə giriş qeydləri.",
+   "content": "Python sintaksisi, verilənlər tipləri, idarəetmə strukturları və funksiyalar üzrə giriş qeydləri.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Python_Programming) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 5,
+   "subject": 1,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Python_Programming · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 21,
+  "fields": {
+   "import_key": "dec26:material:7",
+   "title": "Calculus: limits, derivatives, integrals",
+   "description": "Core ideas of single-variable calculus with worked examples.",
+   "content": "Core ideas of single-variable calculus with worked examples.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Calculus) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 2,
+   "subject": 2,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Calculus · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 22,
+  "fields": {
+   "import_key": "dec26:material:8",
+   "title": "Hesab: limit, törəmə, inteqral",
+   "description": "Birdəyişənli diferensial və inteqral hesabın əsas anlayışları, həll olunmuş nümunələrlə.",
+   "content": "Birdəyişənli diferensial və inteqral hesabın əsas anlayışları, həll olunmuş nümunələrlə.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Calculus) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 2,
+   "subject": 2,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Calculus · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 23,
+  "fields": {
+   "import_key": "dec26:material:9",
+   "title": "Linear algebra essentials",
+   "description": "Vectors, matrices, systems of linear equations and determinants.",
+   "content": "Vectors, matrices, systems of linear equations and determinants.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Linear_Algebra) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 3,
+   "subject": 2,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Linear_Algebra · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 24,
+  "fields": {
+   "import_key": "dec26:material:10",
+   "title": "Xətti cəbrin əsasları",
+   "description": "Vektorlar, matrislər, xətti tənliklər sistemi və determinantlar.",
+   "content": "Vektorlar, matrislər, xətti tənliklər sistemi və determinantlar.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Linear_Algebra) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 3,
+   "subject": 2,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Linear_Algebra · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 25,
+  "fields": {
+   "import_key": "dec26:material:11",
+   "title": "Statistics: descriptive measures",
+   "description": "Mean, median, mode, variance and standard deviation, and when to use each.",
+   "content": "Mean, median, mode, variance and standard deviation, and when to use each.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Statistics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 7,
+   "subject": 6,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Statistics · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 26,
+  "fields": {
+   "import_key": "dec26:material:12",
+   "title": "Statistika: təsviri göstəricilər",
+   "description": "Orta, median, moda, dispersiya və standart kənarlaşma; hansının nə vaxt işlədilməsi.",
+   "content": "Orta, median, moda, dispersiya və standart kənarlaşma; hansının nə vaxt işlədilməsi.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Statistics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 7,
+   "subject": 6,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Statistics · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 27,
+  "fields": {
+   "import_key": "dec26:material:13",
+   "title": "Statistics: probability and distributions",
+   "description": "Basics of probability and common distributions used in data analysis.",
+   "content": "Basics of probability and common distributions used in data analysis.\n\n[English summary · Wikibooks contributors](https://en.wikibooks.org/wiki/Statistics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 7,
+   "subject": 6,
+   "category": 3,
+   "language": "en",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Statistics · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.material",
+  "pk": 28,
+  "fields": {
+   "import_key": "dec26:material:14",
+   "title": "Statistika: ehtimal və paylanmalar",
+   "description": "Ehtimalın əsasları və verilənlərin təhlilində işlədilən geniş yayılmış paylanmalar.",
+   "content": "Ehtimalın əsasları və verilənlərin təhlilində işlədilən geniş yayılmış paylanmalar.\n\n[Azərbaycan dilində xülasə · Wikibooks contributors](https://en.wikibooks.org/wiki/Statistics) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)",
+   "university": 7,
+   "subject": 6,
+   "category": 3,
+   "language": "az",
+   "paper_type": "not_exam",
+   "source_note": "Demo · https://en.wikibooks.org/wiki/Statistics · CC BY-SA 4.0 (Wikibooks) · Source flag: 0",
+   "status": "approved",
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 1,
+  "fields": {
+   "import_key": null,
+   "university": null,
+   "title": "Programming fundamentals",
+   "description": "Illustrative practice quiz. Sample questions are for demonstration and are not official examination questions.",
+   "subject": 1,
+   "language": "en",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 2,
+  "fields": {
+   "import_key": null,
+   "university": null,
+   "title": "Riyaziyyat əsasları",
+   "description": "Illustrative practice quiz. Sample questions are for demonstration and are not official examination questions.",
+   "subject": 2,
+   "language": "az",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 3,
+  "fields": {
+   "import_key": null,
+   "university": null,
+   "title": "Economics: core concepts",
+   "description": "Illustrative practice quiz. Sample questions are for demonstration and are not official examination questions.",
+   "subject": 3,
+   "language": "en",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 4,
+  "fields": {
+   "import_key": null,
+   "university": null,
+   "title": "Məlumat savadlılığı: faizlər və median",
+   "description": "Illustrative practice quiz. Sample questions are for demonstration and are not official examination questions.",
+   "subject": 6,
+   "language": "az",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 5,
+  "fields": {
+   "import_key": "dec26:quiz:1",
+   "university": 1,
+   "title": "Alqoritmlərin əsasları / Algorithms basics",
+   "description": "Demo · ASOIU · Practice only / Nümunə",
+   "subject": 1,
+   "language": "bi",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 6,
+  "fields": {
+   "import_key": "dec26:quiz:2",
+   "university": 2,
+   "title": "Hesabın əsasları / Calculus basics",
+   "description": "Demo · ADA · Practice only / Nümunə",
+   "subject": 2,
+   "language": "bi",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 7,
+  "fields": {
+   "import_key": "dec26:quiz:3",
+   "university": 7,
+   "title": "Təsviri statistika / Descriptive statistics",
+   "description": "Demo · AzUAC · Practice only / Nümunə",
+   "subject": 6,
+   "language": "bi",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.quiz",
+  "pk": 8,
+  "fields": {
+   "import_key": "dec26:quiz:4",
+   "university": 4,
+   "title": "İqtisadiyyatın əsasları / Economics basics",
+   "description": "Demo · UNEC · Practice only / Nümunə",
+   "subject": 3,
+   "language": "bi",
+   "is_active": true,
+   "is_demo": true
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 1,
+  "fields": {
+   "quiz": 1,
+   "text": "Which notation commonly describes algorithm growth?",
+   "explanation": "Big-O notation expresses how resource use scales with input size.",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 2,
+  "fields": {
+   "quiz": 1,
+   "text": "Which structure follows FIFO order?",
+   "explanation": "A queue serves the earliest inserted item first.",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 3,
+  "fields": {
+   "quiz": 1,
+   "text": "What does O(n) indicate?",
+   "explanation": "Work grows proportionally to input size.",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 4,
+  "fields": {
+   "quiz": 2,
+   "text": "2x = 10 olduqda x neçədir?",
+   "explanation": "Hər iki tərəfi 2-yə bölün: x = 5.",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 5,
+  "fields": {
+   "quiz": 2,
+   "text": "Üçbucağın daxili bucaqlarının cəmi neçə dərəcədir?",
+   "explanation": "Evklid həndəsəsində üçbucağın bucaqlarının cəmi 180°-dir.",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 6,
+  "fields": {
+   "quiz": 2,
+   "text": "7-nin kvadratı neçədir?",
+   "explanation": "7 × 7 = 49.",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 7,
+  "fields": {
+   "quiz": 3,
+   "text": "What is opportunity cost?",
+   "explanation": "Opportunity cost captures the best alternative not chosen.",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 8,
+  "fields": {
+   "quiz": 3,
+   "text": "If demand rises while supply is unchanged, equilibrium price typically…",
+   "explanation": "A demand shift right tends to raise price, all else equal.",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 9,
+  "fields": {
+   "quiz": 3,
+   "text": "GDP measures the value of…",
+   "explanation": "GDP summarizes domestic production over a period.",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 10,
+  "fields": {
+   "quiz": 4,
+   "text": "40%-dən 50%-ə dəyişmə neçə faiz bəndidir?",
+   "explanation": "Faiz bəndi üçün iki göstəricinin fərqini tapın.",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 11,
+  "fields": {
+   "quiz": 4,
+   "text": "2, 3, 3, 4, 18 sırasının medianı neçədir?",
+   "explanation": "Beş qiymətin ortasında üçüncü qiymət dayanır.",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 12,
+  "fields": {
+   "quiz": 4,
+   "text": "15 cavabın 6-sı müsbətdirsə, müsbət cavabların payı nə qədərdir?",
+   "explanation": "6 / 15 × 100% = 40%.",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 13,
+  "fields": {
+   "quiz": 5,
+   "text": "Məsələni müstəqil alt məsələlərə bölüb nəticələri birləşdirən üsul hansıdır? / Which technique splits a problem into independent subproblems and combines their results?",
+   "explanation": "",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 14,
+  "fields": {
+   "quiz": 5,
+   "text": "Sadə rekursiv Fibonaççi hesablamasının zaman mürəkkəbliyi nədir? / What is the time complexity of naive recursive Fibonacci?",
+   "explanation": "",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 15,
+  "fields": {
+   "quiz": 5,
+   "text": "İkili axtarış üçün giriş massivi necə olmalıdır? / Binary search requires the input to be:",
+   "explanation": "",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 16,
+  "fields": {
+   "quiz": 5,
+   "text": "Memoizasiya nə edir? / What does memoization do?",
+   "explanation": "",
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 17,
+  "fields": {
+   "quiz": 6,
+   "text": "x²-nin törəməsi nəyə bərabərdir? / What is the derivative of x²?",
+   "explanation": "",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 18,
+  "fields": {
+   "quiz": 6,
+   "text": "∫ 2x dx nəyə bərabərdir? / What is ∫ 2x dx?",
+   "explanation": "",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 19,
+  "fields": {
+   "quiz": 6,
+   "text": "lim (x→0) sin(x)/x bərabərdir: / lim (x→0) sin(x)/x equals:",
+   "explanation": "",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 20,
+  "fields": {
+   "quiz": 6,
+   "text": "Sabitin törəməsi: / The derivative of a constant is:",
+   "explanation": "",
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 21,
+  "fields": {
+   "quiz": 7,
+   "text": "1, 3, 5, 7, 100 ədədlərinin medianı nədir? / What is the median of 1, 3, 5, 7, 100?",
+   "explanation": "",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 22,
+  "fields": {
+   "quiz": 7,
+   "text": "Hansı göstərici kənar qiymətlərə qarşı daha davamlıdır? / Which measure is more robust to outliers?",
+   "explanation": "",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 23,
+  "fields": {
+   "quiz": 7,
+   "text": "Standart kənarlaşma nəyi ölçür? / Standard deviation measures:",
+   "explanation": "",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 24,
+  "fields": {
+   "quiz": 7,
+   "text": "2, 4, 6 ədədlərinin orta qiyməti nədir? / What is the mean of 2, 4, 6?",
+   "explanation": "",
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 25,
+  "fields": {
+   "quiz": 8,
+   "text": "Tələb qanununa görə qiymət artdıqda (digər şərtlər eyni) tələb olunan miqdar: / According to the law of demand, when price rises (ceteris paribus), quantity demanded:",
+   "explanation": "",
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 26,
+  "fields": {
+   "quiz": 8,
+   "text": "Alternativ dəyər nədir? / Opportunity cost is:",
+   "explanation": "",
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 27,
+  "fields": {
+   "quiz": 8,
+   "text": "İnflyasiya nədir? / Inflation is:",
+   "explanation": "",
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.question",
+  "pk": 28,
+  "fields": {
+   "quiz": 8,
+   "text": "ÜDM nəyi ölçür? / GDP measures:",
+   "explanation": "",
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 1,
+  "fields": {
+   "question": 1,
+   "text": "Big-O",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 2,
+  "fields": {
+   "question": 1,
+   "text": "HTML",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 3,
+  "fields": {
+   "question": 1,
+   "text": "CSV",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 4,
+  "fields": {
+   "question": 1,
+   "text": "CSS",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 5,
+  "fields": {
+   "question": 2,
+   "text": "Queue",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 6,
+  "fields": {
+   "question": 2,
+   "text": "Stack",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 7,
+  "fields": {
+   "question": 2,
+   "text": "Tree",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 8,
+  "fields": {
+   "question": 2,
+   "text": "Graph",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 9,
+  "fields": {
+   "question": 3,
+   "text": "Linear growth",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 10,
+  "fields": {
+   "question": 3,
+   "text": "Constant growth",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 11,
+  "fields": {
+   "question": 3,
+   "text": "Quadratic growth",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 12,
+  "fields": {
+   "question": 3,
+   "text": "No growth",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 13,
+  "fields": {
+   "question": 4,
+   "text": "5",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 14,
+  "fields": {
+   "question": 4,
+   "text": "2",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 15,
+  "fields": {
+   "question": 4,
+   "text": "10",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 16,
+  "fields": {
+   "question": 4,
+   "text": "20",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 17,
+  "fields": {
+   "question": 5,
+   "text": "180°",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 18,
+  "fields": {
+   "question": 5,
+   "text": "90°",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 19,
+  "fields": {
+   "question": 5,
+   "text": "270°",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 20,
+  "fields": {
+   "question": 5,
+   "text": "360°",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 21,
+  "fields": {
+   "question": 6,
+   "text": "49",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 22,
+  "fields": {
+   "question": 6,
+   "text": "14",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 23,
+  "fields": {
+   "question": 6,
+   "text": "42",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 24,
+  "fields": {
+   "question": 6,
+   "text": "77",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 25,
+  "fields": {
+   "question": 7,
+   "text": "The value of the next-best forgone alternative",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 26,
+  "fields": {
+   "question": 7,
+   "text": "Only the cash price",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 27,
+  "fields": {
+   "question": 7,
+   "text": "Total revenue",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 28,
+  "fields": {
+   "question": 7,
+   "text": "A tax rate",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 29,
+  "fields": {
+   "question": 8,
+   "text": "Rises",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 30,
+  "fields": {
+   "question": 8,
+   "text": "Falls to zero",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 31,
+  "fields": {
+   "question": 8,
+   "text": "Never changes",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 32,
+  "fields": {
+   "question": 8,
+   "text": "Becomes a wage",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 33,
+  "fields": {
+   "question": 9,
+   "text": "Final goods and services produced domestically",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 34,
+  "fields": {
+   "question": 9,
+   "text": "Only exports",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 35,
+  "fields": {
+   "question": 9,
+   "text": "All household savings",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 36,
+  "fields": {
+   "question": 9,
+   "text": "Stock prices alone",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 37,
+  "fields": {
+   "question": 10,
+   "text": "10",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 38,
+  "fields": {
+   "question": 10,
+   "text": "25",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 39,
+  "fields": {
+   "question": 10,
+   "text": "50",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 40,
+  "fields": {
+   "question": 10,
+   "text": "90",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 41,
+  "fields": {
+   "question": 11,
+   "text": "3",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 42,
+  "fields": {
+   "question": 11,
+   "text": "6",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 43,
+  "fields": {
+   "question": 11,
+   "text": "4",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 44,
+  "fields": {
+   "question": 11,
+   "text": "18",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 45,
+  "fields": {
+   "question": 12,
+   "text": "40%",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 46,
+  "fields": {
+   "question": 12,
+   "text": "25%",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 47,
+  "fields": {
+   "question": 12,
+   "text": "60%",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 48,
+  "fields": {
+   "question": 12,
+   "text": "90%",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 49,
+  "fields": {
+   "question": 13,
+   "text": "Böl və hökm sür / Divide and conquer",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 50,
+  "fields": {
+   "question": 13,
+   "text": "Yalnız acgöz seçim / Greedy choice only",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 51,
+  "fields": {
+   "question": 13,
+   "text": "Təsadüfi təxmin / Random guessing",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 52,
+  "fields": {
+   "question": 13,
+   "text": "Yalnız təpəyə dırmanma / Hill-climbing only",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 53,
+  "fields": {
+   "question": 14,
+   "text": "Eksponensial / Exponential",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 54,
+  "fields": {
+   "question": 14,
+   "text": "Xətti / Linear",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 55,
+  "fields": {
+   "question": 14,
+   "text": "Loqarifmik / Logarithmic",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 56,
+  "fields": {
+   "question": 14,
+   "text": "Sabit / Constant",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 57,
+  "fields": {
+   "question": 15,
+   "text": "Çeşidlənmiş / Sorted",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 58,
+  "fields": {
+   "question": 15,
+   "text": "Yalnız təkrarsız qiymətlər / Unique values only",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 59,
+  "fields": {
+   "question": 15,
+   "text": "Cüt uzunluqlu / Of even length",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 60,
+  "fields": {
+   "question": 15,
+   "text": "Hamısı müsbət / All positive",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 61,
+  "fields": {
+   "question": 16,
+   "text": "Təkrar hesablamamaq üçün nəticələri saxlayır / Stores computed results to avoid recomputation",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 62,
+  "fields": {
+   "question": 16,
+   "text": "Verilənləri çeşidləyir / Sorts the data",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 63,
+  "fields": {
+   "question": 16,
+   "text": "Faylları sıxır / Compresses files",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 64,
+  "fields": {
+   "question": 16,
+   "text": "Nəticələri şifrələyir / Encrypts results",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 65,
+  "fields": {
+   "question": 17,
+   "text": "2x / 2x",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 66,
+  "fields": {
+   "question": 17,
+   "text": "x / x",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 67,
+  "fields": {
+   "question": 17,
+   "text": "x² / x²",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 68,
+  "fields": {
+   "question": 17,
+   "text": "2 / 2",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 69,
+  "fields": {
+   "question": 18,
+   "text": "x² + C / x² + C",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 70,
+  "fields": {
+   "question": 18,
+   "text": "2x² + C / 2x² + C",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 71,
+  "fields": {
+   "question": 18,
+   "text": "x + C / x + C",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 72,
+  "fields": {
+   "question": 18,
+   "text": "2 + C / 2 + C",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 73,
+  "fields": {
+   "question": 19,
+   "text": "1 / 1",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 74,
+  "fields": {
+   "question": 19,
+   "text": "0 / 0",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 75,
+  "fields": {
+   "question": 19,
+   "text": "∞ / ∞",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 76,
+  "fields": {
+   "question": 19,
+   "text": "Mövcud deyil / It does not exist",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 77,
+  "fields": {
+   "question": 20,
+   "text": "0 / 0",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 78,
+  "fields": {
+   "question": 20,
+   "text": "1 / 1",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 79,
+  "fields": {
+   "question": 20,
+   "text": "Sabitin özü / The constant itself",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 80,
+  "fields": {
+   "question": 20,
+   "text": "Təyin olunmayıb / Undefined",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 81,
+  "fields": {
+   "question": 21,
+   "text": "5 / 5",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 82,
+  "fields": {
+   "question": 21,
+   "text": "23,2 / 23.2",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 83,
+  "fields": {
+   "question": 21,
+   "text": "100 / 100",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 84,
+  "fields": {
+   "question": 21,
+   "text": "3 / 3",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 85,
+  "fields": {
+   "question": 22,
+   "text": "Median / Median",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 86,
+  "fields": {
+   "question": 22,
+   "text": "Orta qiymət / Mean",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 87,
+  "fields": {
+   "question": 22,
+   "text": "Cəm / Sum",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 88,
+  "fields": {
+   "question": 22,
+   "text": "Variasiya genişliyi / Range",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 89,
+  "fields": {
+   "question": 23,
+   "text": "Qiymətlərin səpələnməsini / Spread of values",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 90,
+  "fields": {
+   "question": 23,
+   "text": "Ən tez-tez rast gələn qiyməti / The most frequent value",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 91,
+  "fields": {
+   "question": 23,
+   "text": "Orta mövqedəki qiyməti / The middle value",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 92,
+  "fields": {
+   "question": 23,
+   "text": "Seçmənin həcmini / The sample size",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 93,
+  "fields": {
+   "question": 24,
+   "text": "4 / 4",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 94,
+  "fields": {
+   "question": 24,
+   "text": "3 / 3",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 95,
+  "fields": {
+   "question": 24,
+   "text": "6 / 6",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 96,
+  "fields": {
+   "question": 24,
+   "text": "12 / 12",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 97,
+  "fields": {
+   "question": 25,
+   "text": "Azalır / Falls",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 98,
+  "fields": {
+   "question": 25,
+   "text": "Artır / Rises",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 99,
+  "fields": {
+   "question": 25,
+   "text": "Dəyişmir / Stays fixed",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 100,
+  "fields": {
+   "question": 25,
+   "text": "İkiqat artır / Doubles",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 101,
+  "fields": {
+   "question": 26,
+   "text": "Əl çəkilən ən yaxşı alternativin dəyəri / The value of the next best alternative given up",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 102,
+  "fields": {
+   "question": 26,
+   "text": "Malın pul qiyməti / The money price of a good",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 103,
+  "fields": {
+   "question": 26,
+   "text": "Dövlət vergisi / A government tax",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 104,
+  "fields": {
+   "question": 26,
+   "text": "Ümumi istehsal xərci / Total production cost",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 105,
+  "fields": {
+   "question": 27,
+   "text": "Qiymət səviyyəsinin ümumi artımı / A general rise in the price level",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 106,
+  "fields": {
+   "question": 27,
+   "text": "İşsizliyin azalması / A fall in unemployment",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 107,
+  "fields": {
+   "question": 27,
+   "text": "İxracın artması / A rise in exports",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 108,
+  "fields": {
+   "question": 27,
+   "text": "Faiz dərəcələrinin enməsi / A fall in interest rates",
+   "is_correct": false,
+   "order": 4
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 109,
+  "fields": {
+   "question": 28,
+   "text": "Ölkədə müəyyən dövrdə istehsal olunan son mal və xidmətlərin dəyəri / Value of final goods and services produced in a country in a period",
+   "is_correct": true,
+   "order": 1
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 110,
+  "fields": {
+   "question": 28,
+   "text": "Ümumi dövlət borcu / Total government debt",
+   "is_correct": false,
+   "order": 2
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 111,
+  "fields": {
+   "question": 28,
+   "text": "Şirkətlərin sayı / Number of firms",
+   "is_correct": false,
+   "order": 3
+  }
+ },
+ {
+  "model": "learning.answeroption",
+  "pk": 112,
+  "fields": {
+   "question": 28,
+   "text": "Fond bazarının dəyəri / Stock market value",
+   "is_correct": false,
+   "order": 4
+  }
+ }
+]

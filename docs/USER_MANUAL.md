@@ -1,6 +1,6 @@
 # StudyHub user manual
 
-Version 1.0 — Documentation (T11)
+15 December 2026 · [Live catalogue and moderation status](FINAL_REPORT.md)
 
 Website: https://fidan.pythonanywhere.com/
 
@@ -94,4 +94,4 @@ No search results: remove filters or use a broader keyword. Upload rejected: che
 
 From **Quizzes**, select **Create quiz**. Fill in the quiz title and language, write at least one question, enter four options and choose the correct option number. Leave unused question forms blank. A staff member reviews the submission and selects **Is active** in Django Admin when it is ready to appear in the quiz catalogue.
 
-Reference: StudyHub_Final_Django_Project(1).zip (forms, routes, templates and admin configuration); StudyHub_University_Demo_Guide(1).md.
+See [the presentation guide](DEMO_GUIDE.md). Staff can inspect university and subject pairs in Offerings. Imported bilingual quizzes display both languages together.
