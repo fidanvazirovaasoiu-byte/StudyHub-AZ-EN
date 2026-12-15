@@ -58,7 +58,7 @@ Dates follow the supplied chart’s Start and Finish columns. Evidence dates do 
 | T6 Core development | 17 Nov | 30 Nov | Exact date unknown | Deployed by 6 Dec, baseline tests 15 Dec | Preserve baseline during release |
 | T7 Study materials | 01 Dec | 14 Dec | 7 Dec baseline | 14 baseline items, 20 additional items staged locally 15 Dec | Review sources before publishing |
 | T8 Learning features | 20 Nov | 26 Nov | 7 Dec baseline | PR #1, activation and scoring retested 15 Dec | Recheck after release |
-| T9 Integration and testing | 15 Dec | 21 Dec | In progress | 18 local tests passed 15 Dec | Verify hosted copy and deployed site |
+| T9 Integration and testing | 15 Dec | 21 Dec | In progress | 18 local tests passed 15 Dec | Hosted copy passed 15 Dec. Verify deployed site |
 | T10 Fixes and retesting | 22 Dec | 24 Dec | Scheduled | Earlier quiz fix 7 Dec, mobile fixes 15 Dec | Run final regression and revisit Docker if required |
 | T11 Documentation | 20 Nov | 10 Dec | 7 Dec baseline | Guide in 874e7bf, database supplement 15 Dec | Append release evidence |
 | T12 Final demonstration | 31 Dec | 31 Dec | Pending | Walkthrough prepared, local rehearsal 15 Dec | Present to instructor |

@@ -1,6 +1,6 @@
 # Integration evidence · 15 December 2026
 
-Base [874e7bf](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/commit/874e7bfe2309bce1f1f0ac44fd01a42be32b248c). Python 3.12, Django 5.2.20, SQLite 3.55.0. All changes and writes tested locally. The existing live homepage loaded and displayed four quizzes. Hosting file access requires sign-in. No production backup, migration, deployment or reload test is recorded here.
+Base [874e7bf](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/commit/874e7bfe2309bce1f1f0ac44fd01a42be32b248c). Python 3.12, Django 5.2.20, SQLite 3.55.0. All changes and writes tested locally. The existing live homepage loaded and displayed four quizzes. No production migration, deployment or post-release reload test has taken place.
 
 ## Counts
 
@@ -37,3 +37,7 @@ Only generated demo accounts appear. Dates shown are local test timestamps. Thes
 ![Offerings with Azerbaijani names](evidence/offering.png)
 ![Pending demo materials](evidence/material.png)
 ![Inactive bilingual quizzes](evidence/quiz.png)
+
+## Hosted snapshot rehearsal
+
+Two private downloads of the hosted SQLite file were byte-identical. Media directories contained zero files and the database referenced no missing uploads. A private SQLite backup matched the source logical dump. On a separate restore, migration 0004 succeeded. Dry run, apply and repeat matched the local baseline table above except that the restored copy began with two accounts and ended with three. Every original row retained all original column values. The hosted snapshot had no attempts, ratings or votes, so preservation of nonempty examples was tested with synthetic records. Integrity returned ok, foreign key checks were empty, guest catalogue pages returned 200 and a pending imported item returned 404. Refresh and verify the private backup at cutover because writes were not suspended for the rehearsal.
