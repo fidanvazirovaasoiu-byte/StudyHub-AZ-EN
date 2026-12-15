@@ -17,3 +17,5 @@ venv/
 .coverage
 htmlcov/
 *.zip
+*.db
+studyhub_seed*.md

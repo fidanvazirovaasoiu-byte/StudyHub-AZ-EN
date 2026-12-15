@@ -17,7 +17,7 @@ def tr(request, key, fallback=None):
 
 def home(request):
     featured = Material.objects.filter(status="approved").select_related("subject", "university", "author")[:6]
-    return render(request, "learning/home.html", {"featured": featured, "subjects": Subject.objects.all()[:8], "universities": University.objects.all()[:6], "quiz_count": Quiz.objects.filter(is_active=True).count()})
+    return render(request, "learning/home.html", {"featured": featured, "subjects": Subject.objects.all()[:8], "universities": University.objects.all(), "quiz_count": Quiz.objects.filter(is_active=True).count()})
 
 def switch_language(request):
     if request.method == "POST":

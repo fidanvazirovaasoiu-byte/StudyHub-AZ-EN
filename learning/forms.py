@@ -89,6 +89,7 @@ class MaterialForm(forms.ModelForm):
 from .models import Quiz
 
 class QuizCreationForm(forms.ModelForm):
+    language = forms.ChoiceField(choices=Material.LANGUAGES, initial="en")
     class Meta:
         model = Quiz
         fields = ('title', 'description', 'subject', 'language')

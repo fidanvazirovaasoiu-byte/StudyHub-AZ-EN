@@ -1,4 +1,6 @@
 # Documentation
+- [Database, ERD and import procedure](DATABASE.md)
+- [Integration evidence and screenshots](VALIDATION.md)
 
 - [User manual](USER_MANUAL.md)
 - [Technical documentation](TECHNICAL_DOCUMENTATION.md)

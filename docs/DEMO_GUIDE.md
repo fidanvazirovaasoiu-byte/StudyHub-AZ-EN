@@ -36,21 +36,29 @@ Open `http://127.0.0.1:8000/`. Run `python manage.py seed_demo` again safely if 
 
 The seed command creates six universities, six subject areas, five material categories, fourteen materials including three original sample practice papers, and four quizzes. No official university paper is bundled.
 
-## Completion checklist — 7 December 2026
+## Database demonstration
 
-Planned dates are transcribed from the original October–December 2026 Gantt chart. Evidence dates show when a result was verified or documented. An unknown actual finish is left open.
+Use an isolated rehearsal site for new writes. In Profile, select ASOIU. Filter by ASOIU, Computer Science, Concept summary and English. After local staff approval, open Algorithms: design techniques and read its source note. In Admin → Offerings, point to the same university and subject. Compare AMU and AzUAC by full name. Show the four options in a question and reload the saved attempt from the dashboard. Use a second student session to demonstrate that the attempt URL returns 404 and Admin is restricted. Keep real accounts and individual results off the projector.
 
-| Task | Planned dates (2026) | Actual finish or dated evidence | Status and evidence |
-| --- | --- | --- | --- |
-| T1 Project planning | 20–22 Oct | Exact finish unknown | Original Gantt baseline exists. |
-| T2 Requirements collection | 23–29 Oct | Exact finish unknown | The approved v2.0 report records the requirements. |
-| T3 Requirements analysis | 30 Oct–5 Nov | Exact finish unknown | The approved report records functional and non-functional requirements. |
-| T4 System design | 6–16 Nov | Exact finish and approval date unknown | Approved System Design Report v2.0 is preserved. v3.0 supplements it. |
-| T5 UI prototype | 6–19 Nov | Verified by 6 Dec | The original prototype finish date is unknown. The implemented desktop and mobile interface passed browser checks. |
-| T6 Core development | 17–30 Nov | Deployed by 6 Dec | The original Django baseline was deployed and verified. |
-| T7 Study materials | 1–14 Dec | 7 Dec | Deployed catalogue verified with 14 original demo materials, three labelled practice papers and four quizzes across AZ and EN. |
-| T8 Learning features | 20–26 Nov | 7 Dec | [FR-10](https://github.com/fidanvazirovaasoiu-byte/StudyHub-AZ-EN/pull/1) merged and deployed. Student submission, staff activation and scoring passed in an isolated browser. |
-| T9 Integration and testing | 15–21 Dec | 7 Dec | Chromium covered registration, profiles, language switching, materials, access controls, moderation, ratings and quizzes. |
-| T10 Fixes and retesting | 22–24 Dec | 7 Dec | Verified quiz-form fix and 13 passing tests. Docker runtime verification remains open because the runtime was unavailable. |
-| T11 Documentation | 20 Nov–10 Dec | 7 Dec | README, guides, testing report and this checklist updated. |
-| T12 Final demonstration | 31 Dec | Guide finalized 7 Dec | Ready for demonstration. Administrator sign-in and material moderation were verified on 7 Dec. The presentation to the professor is pending. |
+**Short explanation for the instructor**
+
+“StudyHub is a bilingual Django 5.2 application. Its views use the ORM to read and write related SQLite tables. One subject can be taught at several universities. An offering records that link even before anyone uploads notes. Students submit content and staff decide what becomes public. Django sessions identify the user, CSRF protection guards forms and the results view checks ownership. The database keeps each attempt and prevents duplicate votes. These checks turn our requirements into behaviours we can demonstrate and retest.”
+
+## Completion checklist · 15 December 2026
+
+Dates follow the supplied chart’s Start and Finish columns. Evidence dates do not establish original completion dates. See [release record](../deployment/RELEASE_VERIFICATION.md), [earlier tests](TESTING_REPORT.md), [FR-10](FR10_VERIFICATION.md) and [current tests](VALIDATION.md).
+
+| Task | Planned start | Planned finish | Actual completion | Verification evidence | Remaining work |
+|---|---|---|---|---|---|
+| T1 Project planning | 20 Oct | 22 Oct | Unknown | Original Gantt reviewed 15 Dec | Confirm original finish |
+| T2 Requirements collection | 23 Oct | 29 Oct | Unknown | 7 Dec guide references v2 report | Check original collection record |
+| T3 Requirements analysis | 30 Oct | 05 Nov | Unknown | 7 Dec guide references functional and quality requirements | Confirm analysis sign-off |
+| T4 System design | 06 Nov | 16 Nov | Unknown | v2 referenced on 7 Dec, ORM and ERD reviewed 15 Dec | Confirm original approval date |
+| T5 UI prototype | 06 Nov | 19 Nov | Unknown | Earlier browser checks by 6 Dec, four widths 15 Dec | Confirm prototype date |
+| T6 Core development | 17 Nov | 30 Nov | Exact date unknown | Deployed by 6 Dec, baseline tests 15 Dec | Preserve baseline during release |
+| T7 Study materials | 01 Dec | 14 Dec | 7 Dec baseline | 14 baseline items, 20 additional items staged locally 15 Dec | Review sources before publishing |
+| T8 Learning features | 20 Nov | 26 Nov | 7 Dec baseline | PR #1, activation and scoring retested 15 Dec | Recheck after release |
+| T9 Integration and testing | 15 Dec | 21 Dec | In progress | 18 local tests passed 15 Dec | Hosted copy passed 15 Dec. Verify deployed site |
+| T10 Fixes and retesting | 22 Dec | 24 Dec | Scheduled | Earlier quiz fix 7 Dec, mobile fixes 15 Dec | Run final regression and revisit Docker if required |
+| T11 Documentation | 20 Nov | 10 Dec | 7 Dec baseline | Guide in 874e7bf, database supplement 15 Dec | Append release evidence |
+| T12 Final demonstration | 31 Dec | 31 Dec | Pending | Walkthrough prepared, local rehearsal 15 Dec | Present to instructor |
